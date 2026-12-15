@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Impacts{% endblock %}
+{% block eyebrow %}Page 3 of 5{% endblock %}
+{% block heading %}Impacts{% endblock %}
+{% block sub %}What learning games do to kids, mentally and socially{% endblock %}
+
+{% block content %}
+<style>
+  .callout h3 { margin: 0 0 4px; font-size: 13px; color: var(--accent); }
+
+  /* Chart with a caption under it */
+  .figure { margin: 0; }
+  .figure img { display: block; width: 100%; max-width: 640px; margin: 0 auto; height: auto; }
+  .figure figcaption { margin-top: 12px; font-size: 13px; color: var(--text-2); text-align: center; }
+</style>
+
+<div class="page">
+  <section class="card article">
+    <h2>Do kids actually learn?</h2>
+    <p>Before getting into the mental and social side, the big question is whether kids learn from these games at all. A big review of studies found students usually learned more with a learning game than without one, and better-designed games beat simpler versions of the same game (Clark et al., 2016). But for math specifically, the boost was small (Tokac et al., 2019). So games aren't magic. How a game is designed decides most of its impact.</p>
+  </section>
+
+  <div class="split">
+    <section class="card article">
+      <h2>Psychological impacts</h2>
+      <p><strong>Motivation.</strong> Kids stick with good learning games. In one study, students played a math game about 7 times longer in their free time when the math was part of the gameplay (Habgood &amp; Ainsworth, 2011). <em>Bad News</em> works the same way, since you learn how fake news spreads by making it yourself in the game (Ball, n.d.).</p>
+      <p><strong>Problem solving.</strong> 56% of teens who play say games have helped their problem-solving skills (Gottfried &amp; Sidoti, 2024). That's the same kind of thinking kids need for word problems in math.</p>
+      <p><strong>Sleep.</strong> 41% of teens who play say gaming has hurt their sleep. The same rewards and levels that keep kids playing make it hard to stop.</p>
+    </section>
+
+    <section class="card article">
+      <h2>Social impacts</h2>
+      <p><strong>Playing together.</strong> 72% of teens who play say they do it to spend time with others, so games can bring kids together instead of isolating them (Gottfried &amp; Sidoti, 2024).</p>
+      <p><strong>Harassment.</strong> 80% of teens think harassment over video games is a problem for people their age. Open chat with strangers is a real risk for younger kids.</p>
+      <p><strong>Paywalls.</strong> When kids who pay get better stuff, kids who can't pay get left behind in their own classroom (Klein, 2021). That's the opposite of what a learning game should do.</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <figure class="figure">
+      <img src="https://www.pewresearch.org/wp-content/uploads/sites/20/2024/05/PI_2024.05.09_video-games_0-12a.png" alt="Pew Research Center chart of how teens who play video games say gaming helps or hurts their problem-solving, friendships, sleep, and more">
+      <figcaption>How teens who play say video games help or hurt different parts of their lives (Gottfried &amp; Sidoti, 2024).</figcaption>
+    </figure>
+  </section>
+
+  <div class="callout">
+    <h3>What this means</h3>
+    <p>Most of the impacts, good or bad, come down to design. Math built into the gameplay keeps kids motivated and playing with friends makes it social, but open chat, paywalls, and no time limits can hurt kids. My proposal tries to keep the good parts and cut the bad ones.</p>
+  </div>
+
+  <section class="card refs">
+    <h2>Sources</h2>
+    <ol>
+      <li>Ball, C. (n.d.). <em>Week 08 – Disinformation, Parts 1 &amp; 2</em> [Video lecture]. Interactive Media and You.</li>
+      <li>Clark, D. B., Tanner-Smith, E. E., &amp; Killingsworth, S. S. (2016). Digital games, design, and learning: A systematic review and meta-analysis. <em>Review of Educational Research, 86</em>(1), 79–122. <a href="https://doi.org/10.3102/0034654315582065">https://doi.org/10.3102/0034654315582065</a></li>
+      <li>Gottfried, J., &amp; Sidoti, O. (2024, May 9). Teens and video games today. Pew Research Center. <a href="https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/">https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/</a></li>
+      <li>Habgood, M. P. J., &amp; Ainsworth, S. E. (2011). Motivating children to learn effectively: Exploring the value of intrinsic integration in educational games. <em>Journal of the Learning Sciences, 20</em>(2), 169–206. <a href="https://doi.org/10.1080/10508406.2010.508029">https://doi.org/10.1080/10508406.2010.508029</a></li>
+      <li>Klein, A. (2021, February 23). Popular interactive math game Prodigy is target of complaint to Federal Trade Commission. Education Week. <a href="https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02">https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02</a></li>
+      <li>Tokac, U., Novak, E., &amp; Thompson, C. G. (2019). Effects of game-based learning on students' mathematics achievement: A meta-analysis. <em>Journal of Computer Assisted Learning, 35</em>(3), 407–420. <a href="https://doi.org/10.1111/jcal.12347">https://doi.org/10.1111/jcal.12347</a></li>
+    </ol>
+  </section>
+</div>
+{% endblock %}

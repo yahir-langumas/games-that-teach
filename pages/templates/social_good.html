@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block title %}Social Good{% endblock %}
+{% block eyebrow %}Page 4 of 5{% endblock %}
+{% block heading %}Social Good{% endblock %}
+{% block sub %}My proposal: Level Up, an after-school math club built around games{% endblock %}
+
+{% block content %}
+<style>
+  .callout { margin-bottom: 20px; }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .step { padding: 16px 18px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-md); }
+  .step-time { font-family: var(--mono); font-size: 12px; color: var(--accent); }
+  .step h3 { margin: 2px 0 6px; font-size: 15px; }
+  .step p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+
+  /* Research finding on the left, what Level Up does on the right */
+  .why { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+  .why th { text-align: left; font-size: 13px; color: var(--text-3); font-weight: 600; padding: 0 12px 8px 0; border-bottom: 1px solid var(--line-2); }
+  .why td { vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); }
+  .why tr:last-child td { border-bottom: 0; }
+  .why td:first-child { color: var(--text-2); width: 50%; }
+
+  /* Chart with a caption under it */
+  .figure { margin: 20px 0 0; }
+  .figure img { display: block; width: 100%; max-width: 640px; margin: 0 auto; height: auto; }
+  .figure figcaption { margin-top: 12px; font-size: 13px; color: var(--text-2); text-align: center; }
+
+  @media (max-width: 700px) {
+    .steps { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+<div class="page">
+  <section class="card article">
+    <h2>The problem</h2>
+    <div class="stats">
+      <div class="stat"><strong>28%</strong><span>of U.S. 8th graders scored proficient in math (2024)</span></div>
+      <div class="stat"><strong>29%</strong><span>of Chicago Public Schools students in grades 3–8 were proficient in math</span></div>
+    </div>
+    <p>The problem I want to help with is math scores. On the 2024 national math test, only 28% of 8th graders scored proficient (NCES, 2025). In Chicago, only 29% of CPS students in grades 3 through 8 were proficient in math last school year (Illinois Policy Institute, 2026). Most kids in the grades I tutor are behind, and more worksheets aren't fixing it.</p>
+    <figure class="figure">
+      <img src="https://files.illinoispolicy.org/wp-content/uploads/2026/10/EHoMj-high-graduation-rate-in-chicago-despite-low-proficiency-.png" alt="Chart comparing the CPS Class of 2026's 83% graduation rate with its 40.1% reading and 25.3% math proficiency as juniors">
+      <figcaption>The CPS Class of 2026 had an 83% graduation rate, but only 25.3% were proficient in math as juniors (Illinois Policy Institute, 2026).</figcaption>
+    </figure>
+  </section>
+
+  <section class="card article">
+    <h2>My proposal</h2>
+    <div class="callout">
+      <p>Level Up is a free after-school math club for 5th through 8th graders where games are the main way kids practice. Tutors run it at places like community centers and libraries, using a free website that sorts math games by topic and grade so any tutor can plan a session in a few minutes.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-time">5 min</span>
+        <h3>Warm up</h3>
+        <p>The tutor introduces the topic, like fractions, with one quick example.</p>
+      </div>
+      <div class="step">
+        <span class="step-time">20 min</span>
+        <h3>Play</h3>
+        <p>Kids play a game from the site in small teams of two or three.</p>
+      </div>
+      <div class="step">
+        <span class="step-time">10 min</span>
+        <h3>Talk it out</h3>
+        <p>The tutor connects the game back to the math, then a quick 3-question check.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Why it's built this way</h2>
+    <table class="why">
+      <tr><th>What the research says</th><th>What Level Up does</th></tr>
+      <tr><td>Games only give a small math boost on their own (Tokac et al., 2019).</td><td>A tutor runs every session and connects the game back to the math.</td></tr>
+      <tr><td>Kids play way longer when the math is the gameplay (Habgood &amp; Ainsworth, 2011).</td><td>The site only lists games where the math is part of the gameplay, not a quiz between levels.</td></tr>
+      <tr><td>Paywalls split students into groups (Klein, 2021).</td><td>Every game on the site has to be fully free, with no memberships.</td></tr>
+      <tr><td>Harassment is a big problem, but most teens play to be with others (Gottfried &amp; Sidoti, 2024).</td><td>Kids play in teams with people in the club, with no open chat.</td></tr>
+      <tr><td>Gaming can hurt sleep (Gottfried &amp; Sidoti, 2024).</td><td>Short sessions right after school, not late at night.</td></tr>
+    </table>
+  </section>
+
+  <section class="card article">
+    <h2>How I'd know it works</h2>
+    <p>Kids would take a short quiz at the start and end of each month, and I'd compare their scores to kids doing regular worksheet practice. I'd also ask kids which games they actually liked, since a game nobody wants to play won't help anyone. Since I already tutor this age group, I could start small with one group and fix what doesn't work before trying it anywhere else.</p>
+  </section>
+
+  <section class="card refs">
+    <h2>Sources</h2>
+    <ol>
+      <li>Gottfried, J., &amp; Sidoti, O. (2024, May 9). Teens and video games today. Pew Research Center. <a href="https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/">https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/</a></li>
+      <li>Habgood, M. P. J., &amp; Ainsworth, S. E. (2011). Motivating children to learn effectively: Exploring the value of intrinsic integration in educational games. <em>Journal of the Learning Sciences, 20</em>(2), 169–206. <a href="https://doi.org/10.1080/10508406.2010.508029">https://doi.org/10.1080/10508406.2010.508029</a></li>
+      <li>Illinois Policy Institute. (2026). Over half of Chicago students below grade level in math, reading. <a href="https://www.illinoispolicy.org/?p=79821">https://www.illinoispolicy.org/?p=79821</a></li>
+      <li>Klein, A. (2021, February 23). Popular interactive math game Prodigy is target of complaint to Federal Trade Commission. Education Week. <a href="https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02">https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02</a></li>
+      <li>National Center for Education Statistics. (2025). NAEP report card: 2024 mathematics, grades 4 and 8. <a href="https://www.nationsreportcard.gov/reports/mathematics/2024/g4_8/">https://www.nationsreportcard.gov/reports/mathematics/2024/g4_8/</a></li>
+      <li>Tokac, U., Novak, E., &amp; Thompson, C. G. (2019). Effects of game-based learning on students' mathematics achievement: A meta-analysis. <em>Journal of Computer Assisted Learning, 35</em>(3), 407–420. <a href="https://doi.org/10.1111/jcal.12347">https://doi.org/10.1111/jcal.12347</a></li>
+    </ol>
+  </section>
+</div>
+{% endblock %}

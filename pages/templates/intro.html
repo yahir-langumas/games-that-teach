@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Introduction{% endblock %}
+{% block eyebrow %}Page 1 of 5{% endblock %}
+{% block heading %}Games That Teach{% endblock %}
+{% block sub %}How video games can help 5th–8th graders get better at math{% endblock %}
+
+{% block content %}
+<style>
+  .intro { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+  .intro .stats { grid-template-columns: minmax(0, 1fr); margin: 0; }
+  .intro .callout { margin: 0 0 16px; }
+  .callout h3 { margin: 0 0 4px; font-size: 13px; color: var(--accent); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+  /* Page cards, like the tool cards on PokéCalc */
+  .tools-head { margin: 16px 0 0; font-size: 20px; }
+  .tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .tool { display: block; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); color: inherit; text-decoration: none; transition: border-color var(--fast) var(--ease); }
+  .tool:hover { border-color: var(--line-2); }
+  .tool-num { font-family: var(--mono); font-size: 12px; color: var(--text-3); }
+  .tool h3 { margin: 2px 0 4px; font-size: 17px; }
+  .tool p { margin: 0 0 12px; color: var(--text-2); font-size: 14px; }
+  .tool-link { font-size: 14px; font-weight: 500; color: var(--accent); }
+
+  @media (max-width: 700px) {
+    .intro, .tools { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+<div class="page">
+  <div class="intro">
+    <section class="card article">
+      <h2>About this project</h2>
+      <p>Hi, I'm Yahir Langumas, a computer science student at UIUC. I grew up playing video games, from Pokémon and Mario to Minecraft, and I still play Minecraft with my friends on a server we run together. Games had me doing math for fun without even noticing.</p>
+      <p>That's why I picked video games for my final project in Interactive Media and You, specifically learning games and how they can help middle school kids with math. I tutor 5th through 8th graders, and it's way easier to get a kid to play a game than to finish a worksheet. Kids today love games just as much as I did. 85% of U.S. teens play video games, and about 4 in 10 play every day (Gottfried &amp; Sidoti, 2024).</p>
+      <div class="callout">
+        <h3>Research question</h3>
+        <p>If kids are already playing games every day, can we use games to help them catch up in math, and what would that actually need to look like?</p>
+      </div>
+      <p>To answer that, I look at how learning games changed over the last 50 years, what they do to kids mentally and socially, and then I propose Level Up, an after-school math club built around games.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{% url 'history' %}">Start with the history</a>
+        <a class="btn btn-secondary" href="{% url 'video' %}">Watch the video</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Quick facts</h2>
+      <div class="stats">
+        <div class="stat"><strong>85%</strong><span>of U.S. teens play video games</span></div>
+        <div class="stat"><strong>4 in 10</strong><span>teens play every day</span></div>
+        <div class="stat"><strong>72%</strong><span>of teens who play do it to hang out with others</span></div>
+      </div>
+    </section>
+  </div>
+
+  <h2 class="tools-head">Pick a page</h2>
+  <div class="tools">
+    <a class="tool" href="{% url 'history' %}">
+      <span class="tool-num">02</span>
+      <h3>History</h3>
+      <p>How learning games went from teacher-made projects to a big business.</p>
+      <span class="tool-link">Read the history</span>
+    </a>
+    <a class="tool" href="{% url 'impacts' %}">
+      <span class="tool-num">03</span>
+      <h3>Impacts</h3>
+      <p>What learning games do to kids, mentally and socially.</p>
+      <span class="tool-link">Read the impacts</span>
+    </a>
+    <a class="tool" href="{% url 'social_good' %}">
+      <span class="tool-num">04</span>
+      <h3>Social Good</h3>
+      <p>My proposal: Level Up, an after-school math club built around games.</p>
+      <span class="tool-link">Read my proposal</span>
+    </a>
+    <a class="tool" href="{% url 'video' %}">
+      <span class="tool-num">05</span>
+      <h3>Video</h3>
+      <p>A 2–3 minute overview of the whole project.</p>
+      <span class="tool-link">Watch the video</span>
+    </a>
+  </div>
+
+  <section class="card refs">
+    <h2>Sources</h2>
+    <ol>
+      <li>Gottfried, J., &amp; Sidoti, O. (2024, May 9). Teens and video games today. Pew Research Center. <a href="https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/">https://www.pewresearch.org/internet/2024/05/09/teens-and-video-games-today/</a></li>
+    </ol>
+  </section>
+</div>
+{% endblock %}

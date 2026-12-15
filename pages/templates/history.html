@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}History{% endblock %}
+{% block eyebrow %}Page 2 of 5{% endblock %}
+{% block heading %}History{% endblock %}
+{% block sub %}How learning games evolved from 1970 to today{% endblock %}
+
+{% block content %}
+<style>
+  /* Each era is a box with its year on the left */
+  .era { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 24px; }
+  .era-year { font-family: var(--mono); font-size: 14px; font-weight: 600; color: var(--accent); padding-top: 3px; }
+  .era h2 { margin: 0 0 10px; font-size: 19px; }
+  .callout h3 { margin: 0 0 4px; font-size: 13px; color: var(--accent); }
+
+  /* Picture with a caption under it */
+  .figure { margin: 0; }
+  .figure img { display: block; width: 100%; max-width: 560px; margin: 0 auto; height: auto; border-radius: var(--r-md); image-rendering: pixelated; }
+  .figure figcaption { margin-top: 12px; font-size: 13px; color: var(--text-2); text-align: center; }
+
+  @media (max-width: 700px) {
+    .era { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  }
+</style>
+
+<div class="page">
+  <section class="card article">
+    <h2>Overview</h2>
+    <p>Learning games have been around for over 50 years, but how they're made and why they're made has changed a lot. Looking at the history, I see three big shifts: who makes the games, where the math is in the game, and how the games make money. In my video game timeline post for this class, I said video games keep reinventing themselves, and learning games are no different.</p>
+  </section>
+
+  <section class="card article era">
+    <span class="era-year">1970s</span>
+    <div>
+      <h2>Made by teachers</h2>
+      <p>The idea of serious games, games made to teach and not just for fun, got its name from Clark Abt in 1970 (Abt, 1970). A year later, three student teachers in Minnesota made <em>The Oregon Trail</em> for an 8th-grade history class. It was just text on a teletype, and in 1974 MECC, a group that ran computers for Minnesota schools, shared it across the state (Toppo, 2021). What stands out to me is that teachers made it and the learning was the game itself. You learned about the trail by trying to survive it.</p>
+    </div>
+  </section>
+
+  <section class="card article era">
+    <span class="era-year">1980s–90s</span>
+    <div>
+      <h2>Learning games become a business</h2>
+      <p>Once schools and homes got computers, learning games turned into a business. <em>The Oregon Trail</em> came out on the Apple II and spread nationwide, and companies like Davidson &amp; Associates sold games like <em>Math Blaster</em> (EdTech Magazine, 2020). A lot of these math games were drills with a game wrapped around them: solve a problem, then get to shoot something. Researchers call this extrinsic integration, where the math and the fun are separate, and it doesn't work as well as when the math is part of the gameplay (Habgood &amp; Ainsworth, 2011).</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <figure class="figure">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Oregon_Trail_(Apple_II)_main_menu.png" alt="Main menu of The Oregon Trail on the Apple II">
+      <figcaption>The main menu of <em>The Oregon Trail</em> on the Apple II (MECC, 1985), the version a lot of kids played in computer class.</figcaption>
+    </figure>
+  </section>
+
+  <section class="card article era">
+    <span class="era-year">2010s</span>
+    <div>
+      <h2>Free to play, pay to win</h2>
+      <p>In the 2010s, math games moved online and became free, which sounds like a win. <em>Prodigy Math</em>, a fantasy battle game, has over 100 million registered users. But free games still need to make money. In 2021, 22 groups filed a complaint with the FTC saying Prodigy pushes kids to buy memberships, and that kids who pay get better items and move faster, splitting students into kids who pay and kids who don't (Klein, 2021).</p>
+    </div>
+  </section>
+
+  <section class="card article era">
+    <span class="era-year">Today</span>
+    <div>
+      <h2>Games everywhere</h2>
+      <p>Now serious games are used for way more than math. In this class we played <em>Bad News</em>, where you become a fake news creator to learn how disinformation spreads (Ball, n.d.). And with <em>Minecraft</em> and <em>Roblox</em> on every kid's phone, games aren't something you only play in the computer lab anymore.</p>
+    </div>
+  </section>
+
+  <div class="callout">
+    <h3>What changed</h3>
+    <p>Learning games got way bigger and easier to get, but they also went from teacher-made tools to products made to sell. That matters for my proposal, because the most popular learning game isn't always the one that teaches the best.</p>
+  </div>
+
+  <section class="card refs">
+    <h2>Sources</h2>
+    <ol>
+      <li>Abt, C. C. (1970). <em>Serious games</em>. Viking Press.</li>
+      <li>Ball, C. (n.d.). <em>Week 08 – Disinformation, Parts 1 &amp; 2</em> [Video lecture]. Interactive Media and You.</li>
+      <li>EdTech Magazine. (2020, April 28). Microsoft DOS and the long history of educational games. <a href="https://edtechmagazine.com/k12/higher/article/2020/04/microsoft-dos-and-long-history-educational-games">https://edtechmagazine.com/k12/higher/article/2020/04/microsoft-dos-and-long-history-educational-games</a></li>
+      <li>Habgood, M. P. J., &amp; Ainsworth, S. E. (2011). Motivating children to learn effectively: Exploring the value of intrinsic integration in educational games. <em>Journal of the Learning Sciences, 20</em>(2), 169–206. <a href="https://doi.org/10.1080/10508406.2010.508029">https://doi.org/10.1080/10508406.2010.508029</a></li>
+      <li>Klein, A. (2021, February 23). Popular interactive math game Prodigy is target of complaint to Federal Trade Commission. Education Week. <a href="https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02">https://www.edweek.org/technology/popular-interactive-math-game-prodigy-is-target-of-complaint-to-federal-trade-commission/2021/02</a></li>
+      <li>MECC. (1985). <em>The Oregon Trail (Apple II) main menu</em> [Screenshot]. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:The_Oregon_Trail_(Apple_II)_main_menu.png">https://commons.wikimedia.org/wiki/File:The_Oregon_Trail_(Apple_II)_main_menu.png</a></li>
+      <li>Toppo, G. (2021, December 2). "Oregon Trail" at 50: How three teachers created the computer game that inspired — and diverted — generations of students. The 74. <a href="https://www.the74million.org/article/oregon-trail-at-50-how-three-teachers-created-the-computer-game-that-inspired-and-diverted-generations-of-students/">https://www.the74million.org/article/oregon-trail-at-50-how-three-teachers-created-the-computer-game-that-inspired-and-diverted-generations-of-students/</a></li>
+    </ol>
+  </section>
+</div>
+{% endblock %}

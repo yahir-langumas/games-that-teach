@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Video Presentation{% endblock %}
+{% block eyebrow %}Page 5 of 5{% endblock %}
+{% block heading %}Video Presentation{% endblock %}
+{% block sub %}A 2–3 minute overview of my project{% endblock %}
+
+{% block content %}
+<style>
+  .video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--r-md); background: var(--surface-3); }
+  .video-empty { display: flex; align-items: center; justify-content: center; color: var(--text-3); font-family: var(--mono); font-size: 13px; }
+</style>
+
+<div class="page">
+  <section class="card">
+    {# The video ID goes in pages/urls.py #}
+    {% if youtube_id %}
+    <iframe class="video" src="https://www.youtube.com/embed/{{ youtube_id }}" title="Games That Teach video presentation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    {% else %}
+    <div class="video video-empty">Video coming soon</div>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}
